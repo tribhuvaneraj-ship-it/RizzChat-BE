@@ -12,7 +12,8 @@ let storage = new CloudinaryStorage({
   cloudinary: cloudinary,
   params: {
     folder: "uploads",
-    allowed_formats: ["jpg", "jpeg", "png", "gif", "webp"],
+    resource_type: "auto",
+    allowed_formats: ["jpg", "jpeg", "png", "gif", "webp", "mp4", "mov", "avi", "webm", "mp3", "wav", "ogg", "pdf", "doc", "docx", "zip", "rar", "7z"],
   },
 });
 

@@ -8,4 +8,5 @@ let db = client.db("project1");
 module.exports = {
   messageCollec: db.collection("messages"),
   photoCollec: db.collection("files"),
+  userCollec: db.collection("users"),
 };
